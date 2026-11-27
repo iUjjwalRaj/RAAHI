@@ -123,10 +123,10 @@ Comprehensive setup instructions, API references, configuration guides, and arch
 
 | Member | Role |
 | :--- | :--- |
-| [Ujjwal Raj](https://github.com/iUjjwalRaj) | Lead Developer & System Architect & DevOps & Integration Engineer|
+| [Ujjwal Raj](https://github.com/iUjjwalRaj) | Lead Developer & System Architect & DevOps |
 | [Samar Kumar](https://github.com/samarkumar4355) | Team Lead & AI/ML Engineer |
 | [Kunal](https://github.com/Kunal988-gif) | Frontend Developer & GIS Developer |
-| [Anjali Mishra](https://github.com/anjalimishra-0007) | Backend Developer &  Creative Designer |
+| [Anjali Mishra](https://github.com/anjalimishra-0007) | Backend Developer &  Creative Designer & Integration Engineer |
 | [Molly Arora](https://github.com/Molly-Arora02) | Research, Testing & Media Lead |
 | [Utkarsh Patwa](https://github.com/utkarshpatwa393-sys) | Documentation & Technical Communications |
 
